@@ -1,0 +1,19 @@
+# FastAPI Backend
+fastapi
+uvicorn[standard]
+python-dotenv
+
+# Database
+motor
+pymongo
+dnspython
+
+# Auth & Security
+bcrypt==4.0.1
+python-jose[cryptography]
+
+# Utilities
+requests
+
+# Frontend (Streamlit)
+streamlit
